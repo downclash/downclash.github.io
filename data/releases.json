@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-24T05:38:12Z",
+  "updated_at": "2026-12-22T23:15:14Z",
   "projects": {
     "v2rayN": {
       "repository": "2dust/v2rayN",
@@ -350,9 +350,9 @@
     },
     "V2rayU": {
       "repository": "yanue/V2rayU",
-      "tag": "v5.4.1",
-      "release_url": "https://github.com/yanue/V2rayU/releases/tag/v5.4.1",
-      "published_at": "2026-11-08T13:26:18Z",
+      "tag": "v5.4.2",
+      "release_url": "https://github.com/yanue/V2rayU/releases/tag/v5.4.2",
+      "published_at": "2026-12-22T16:16:49Z",
       "assets": [
         {
           "platform": "macos",
@@ -360,10 +360,10 @@
           "format": "DMG",
           "variant": "",
           "name": "V2rayU-64.dmg",
-          "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-64.dmg",
-          "size": 82753635,
-          "id": 724008882,
-          "sha256": "44134a088b01e2ecb5eec9dcbb26e70883dd30a6b5d7a98842d06493378759b2"
+          "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.2/V2rayU-64.dmg",
+          "size": 82810615,
+          "id": 922528182,
+          "sha256": "220dee5354ad46e1c024e9f300642f1dfae7d826b8bab0f3499b3bca75d15a12"
         },
         {
           "platform": "macos",
@@ -371,10 +371,10 @@
           "format": "DMG",
           "variant": "",
           "name": "V2rayU-arm64.dmg",
-          "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-arm64.dmg",
-          "size": 82753629,
-          "id": 724008884,
-          "sha256": "efe035f6f585140ca75c89debe07d5802d08e4495a0664a4b9eb0b1990f82001"
+          "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.2/V2rayU-arm64.dmg",
+          "size": 82810614,
+          "id": 922528178,
+          "sha256": "65dbc42e00cf4f40ac345cd35183e41dfe86b14db3c87b13a5a1c9c729f99399"
         }
       ]
     }
